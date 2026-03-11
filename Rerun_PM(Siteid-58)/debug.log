@@ -1,0 +1,8 @@
+[0728/180258.621:ERROR:process_reader_win.cc(123)] NtOpenThread: {アクセス拒否} プロセスはオブジェクトのアクセスを要求しましたが、アクセス権が与えられていません。 (0xc0000022)
+[0728/180258.624:ERROR:exception_snapshot_win.cc(98)] thread ID 4452 not found in process
+[0728/180258.875:ERROR:process_reader_win.cc(123)] NtOpenThread: {アクセス拒否} プロセスはオブジェクトのアクセスを要求しましたが、アクセス権が与えられていません。 (0xc0000022)
+[0728/180258.875:ERROR:exception_snapshot_win.cc(98)] thread ID 5700 not found in process
+[0728/180307.699:ERROR:process_reader_win.cc(123)] NtOpenThread: {アクセス拒否} プロセスはオブジェクトのアクセスを要求しましたが、アクセス権が与えられていません。 (0xc0000022)
+[0728/180307.699:ERROR:exception_snapshot_win.cc(98)] thread ID 4856 not found in process
+[0728/180307.949:ERROR:process_reader_win.cc(123)] NtOpenThread: {アクセス拒否} プロセスはオブジェクトのアクセスを要求しましたが、アクセス権が与えられていません。 (0xc0000022)
+[0728/180307.949:ERROR:exception_snapshot_win.cc(98)] thread ID 4100 not found in process
